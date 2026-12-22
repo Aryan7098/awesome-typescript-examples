@@ -13,7 +13,7 @@ module.exports = {
     ],
     // @faker-js/faker v10 is published as ESM only, so transpile it to CommonJS for Jest
     "\\.m?js$": [
-      "@swc/jest",
+      "<rootDir>/jest.esm-transformer.js",
       {
         jsc: { parser: { syntax: "ecmascript" } },
         module: { type: "commonjs" },
